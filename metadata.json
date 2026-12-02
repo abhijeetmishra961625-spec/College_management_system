@@ -1,0 +1,6 @@
+{
+  "name": "College Management System",
+  "description": "A complete responsive College Management System built with HTML5, CSS3, Vanilla JavaScript, and Bootstrap 5 featuring Student, Teacher, Attendance, and Timetable management modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
